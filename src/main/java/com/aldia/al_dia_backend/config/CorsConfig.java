@@ -14,7 +14,10 @@ public class CorsConfig {
             @Override
             public void addCorsMappings(CorsRegistry registry) {
                 registry.addMapping("/api/**")
-                        .allowedOrigins("http://127.0.0.1:5500")
+                        .allowedOrigins(
+                                "http://127.0.0.1:5500",
+                                "https://backend-planificador-tareas.onrender.com",
+                                "https://scardon14.github.io/")
                         .allowedMethods(
                                 "GET",
                                 "POST",
