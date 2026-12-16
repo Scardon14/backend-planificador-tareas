@@ -16,8 +16,8 @@ public class CorsConfig {
                 registry.addMapping("/api/**")
                         .allowedOrigins(
                                 "http://127.0.0.1:5500",
-                                "https://backend-planificador-tareas.onrender.com",
-                                "https://scardon14.github.io/")
+                                /*"https://backend-planificador-tareas.onrender.com",*/
+                                "https://scardon14.github.io")
                         .allowedMethods(
                                 "GET",
                                 "POST",
